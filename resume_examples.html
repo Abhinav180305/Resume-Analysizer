@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Examples - Career Resources Hub</title>
+    <style>
+        /* CSS for Resume Examples section */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        h1 {
+            margin-bottom: 10px;
+        }
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .resource-grid {
+            display: grid;
+            grid-template-rows: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .resource-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+        .resource-card:hover {
+            transform: translateY(-5px);
+        }
+        .resource-card h3 {
+            color: #3498db;
+            margin-bottom: 10px;
+        }
+        .resource-card p {
+            margin-bottom: 15px;
+            color: #666;
+        }
+        img{
+            height:500px;
+            width:540px;
+            padding:50px;
+        }
+        #imc{
+           display:flex;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            .resource-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Career Resources Hub</h1>
+            <p>Everything you need for your job search</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <section id="resume-examples">
+            <h2>Resume Examples</h2>
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h3>Software Engineer Resume</h3>
+                    <p>Example resume made for software engineering jobs. Highlights coding skills, technical tools, and real projects. Great for showing problem-solving and development experience</p>
+                    <div id="imc">
+                        <p><img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 225827.png') }}" alt="Interview Preparation Checklist">
+                           
+                            <img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 225848.png') }}" alt="Interview Preparation Checklist">
+                             </p>
+                            <p><img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 225910.png') }}" alt="Interview Preparation Checklist">
+                           
+                                <img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 225938.png') }}" alt="Interview Preparation Checklist">
+                                Software Engineer Resume</p>
+                        </div>
+                </div>
+                <div class="resource-card">
+                    <h3>Marketing Resume</h3>
+                    <p>Resume sample for marketing roles, focused on campaigns, results, and creative strategy. Shows skills in branding, social media, and reaching target audiences</p>
+                    <div id="imc">
+                        <p><img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 230755.png') }}" alt="Interview Preparation Checklist">
+                           
+                            <img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 230811.png') }}" alt="Interview Preparation Checklist">
+                             </p>
+                            <p><img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 230826.png') }}" alt="Interview Preparation Checklist">
+                           
+                                <img src="{{ url_for('static', filename='images/Market.png') }}" alt="Interview Preparation Checklist">
+                                Marketing Resume </p>
+                        </div>
+                </div>
+                <div class="resource-card">
+                    <h3>Data Analyst Resume</h3>
+                    <p>Example resume that highlights analytical skills, tools like SQL and Excel, and the ability to tell stories with data. Great for roles focused on insights and decision-making.</p>
+                    <div id="imc">
+                        <p><img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 231840.png') }}" alt="Interview Preparation Checklist">
+                           
+                            <img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 231911.png') }}" alt="Interview Preparation Checklist">
+                             </p>
+                            <p><img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 231947.png') }}" alt="Interview Preparation Checklist">
+                           
+                                <img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 232003.png') }}" alt="Interview Preparation Checklist">
+                                Marketing Resume </p>
+                        </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>© 2025 Career Resources Hub. All rights reserved.</p>
+            <p>Contact us at <p>rajma@gmail.com</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results - Skill Match</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='design.css') }}">
+    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Add favicon -->
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="site-title">Skill Match</h1>
+        </div>
+    </header>
+    <main class="container">
+        <section class="results-intro">
+            <p>Here are your results based on your resume and the job description.</p>
+            <p class="match-percentage">Match Percentage: <span>{{ match_percentage }}%</span></p>
+        </section>
+
+        <section class="skills-analysis">
+            <div class="skill-category">
+                <h2>Resume Skills</h2>
+                <ul class="skills-list">
+                    {% for skill in resume_skills %}
+                    <li class="skill-item">{{ skill }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+
+            <div class="skill-category">
+                <h2>Job Skills</h2>
+                <ul class="skills-list">
+                    {% for skill in job_skills %}
+                    <li class="skill-item">{{ skill }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </section>
+
+        <section class="suggestions">
+            <div class="suggestion-category">
+                <h2>Additional Skills Suggestions</h2>
+                {% if additional_skills %}
+                    <ul>
+                        {% for skill in additional_skills %}
+                            <li>{{ skill }}</li>
+                        {% endfor %}
+                    </ul>
+                {% else %}
+                    <p class="suggestion-text">{{ message }}</p>
+                {% endif %}
+            </div>
+        </section>
+        <!-- <section class="visualization">
+            <h2>Skill Match Overview</h2>
+            <div class="chart-container">
+                <img src="data:image/png;base64,{{ plot_image | safe }}" alt="Skill Match Overview Visualization">
+            </div>
+        </section> -->
+    </main>
+    <footer class="site-footer">
+        <p>© 2025 Skill Match. All rights reserved.</p>
+    </footer>
+    <script>
+        const ctx = document.getElementById('experienceChart').getContext('2d');
+        const experienceChart = new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: { experience_labels , tojson }},
+                datasets: [{
+                    label: 'Years of Experience',
+                    data: { experience_values , tojson },
+                    backgroundColor: 'rgba(75, 192, 192, 0.6)',
+                    borderColor: 'rgba(75, 192, 192, 1)',
+                    borderWidth: 1
+                }]
+            },
+            options, {
+                responsive: true,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: {
+                            display: true,
+                            text: 'Years'
+                        }
+                    },
+                    x: {
+                        title: {
+                            display: true,
+                            text: 'Roles / Companies'
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: true,
+                        position: 'top'
+                    },
+                    title: {
+                        display: false
+                    }
+                }
+            }
+        );
+    </script>
+    
+</body>
+
+</html>

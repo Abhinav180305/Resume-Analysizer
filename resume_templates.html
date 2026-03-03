@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Templates - Career Resources Hub</title>
+    <style>
+        /* CSS for Resume Templates section */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        h1 {
+            margin-bottom: 10px;
+        }
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .resource-grid {
+            display: grid;
+            grid-template-rows: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .resource-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+        .resource-card:hover {
+            transform: translateY(-5px);
+        }
+        .resource-card h3 {
+            color: #3498db;
+            margin-bottom: 10px;
+        }
+        .resource-card p {
+            margin-bottom: 15px;
+            color: #666;
+        }
+        img{
+            height:600px;
+            width:540px;
+            padding:40px;
+        }
+        #imd{
+           display:flex;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            .resource-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Career Resources Hub</h1>
+            <p>Everything you need for your job search</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <section id="resume-templates">
+            <h2>Resume Templates</h2>
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h3>Chronological Resume</h3>
+                    <p>Traditional format that lists your work history in reverse order, starting with the most recent job. Ideal for people with steady work experience. Easy to read and shows your career growth clearly. Great for applying to jobs in the same field</p>
+                    <div id="imd">
+                        <p><img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 232441.png') }}" alt="Interview Preparation Checklist">
+                           
+                            <img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 232522.png') }}" alt="Interview Preparation Checklist">
+                             </p>
+                            <p><img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 232550.png') }}" alt="Interview Preparation Checklist">
+                           
+                                <img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 232616.png') }}" alt="Interview Preparation Checklist">
+                                Marketing Resume </p>
+                        </div>
+                </div>
+                <div class="resource-card">
+                    <h3>Functional Resume</h3>
+                    <p>Focuses on your skills and strengths instead of your job timeline. Good for people changing careers or with gaps in work history. Highlights what you can do, not just where you’ve worked. Helpful if your experience comes from different roles or projects</p>
+                    <div id="imd">
+                        <p><img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 233053.png') }}" alt="Interview Preparation Checklist">
+                           
+                            <img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 233214.png') }}" alt="Interview Preparation Checklist">
+                             </p>
+                            <p><img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 233159.png') }}" alt="Interview Preparation Checklist">
+                           
+                                <img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 233146.png') }}" alt="Interview Preparation Checklist">
+                                Functional Resume </p>
+                        </div>
+                </div>
+                <div class="resource-card">
+                    <h3>Combination Resume</h3>
+                    <p>Blends both skills and work history in one format. Great for showing what you can do and where you’ve worked. Useful if you have strong experience and key skills to highlight. Ideal for mid-level to experienced professionals</p>
+                    <div id="imd">
+                        <p><img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 233727.png') }}" alt="Interview Preparation Checklist">
+                           
+                                <img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 233940.png') }}" alt="Interview Preparation Checklist">
+                                Combination Resume </p>
+                        </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>© 2025 Career Resources Hub. All rights reserved.</p>
+            <p>Contact us at <p>rajma@gmail.com</p>
+            
+        </div>
+    </footer>
+</body>
+</html>

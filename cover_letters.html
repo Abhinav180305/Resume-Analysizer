@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cover Letters - Career Resources Hub</title>
+    <style>
+        /* CSS for Cover Letters section */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        h1 {
+            margin-bottom: 10px;
+        }
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .resource-grid {
+            display: grid;
+            grid-template-rows: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .resource-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+        .resource-card:hover {
+            transform: translateY(-5px);
+        }
+        .resource-card h3 {
+            color: #3498db;
+            margin-bottom: 10px;
+        }
+        img{
+            height:500px;
+            width:540px;
+            padding:50px;
+        }
+        #imb{
+           display:flex;
+        }
+        .resource-card p {
+            margin-bottom: 15px;
+            color: #666;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            .resource-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Career Resources Hub</h1>
+            <p>Everything you need for your job search</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <section id="cover-letters">
+            <h2>Cover Letter Samples</h2>
+            <p>Browse through our professionally designed cover letter examples tailored for different career situations. Use them as inspiration or templates to craft your own compelling letters.</p>
+    
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h3>Entry-Level Cover Letter</h3>
+                    <p>Perfect for recent graduates or those new to the workforce. Focuses on education, internships, and transferable skills. Great for showing enthusiasm and willingness to learn.</p>
+                    <div id="imb">
+                        <p><img src="{{ url_for('static', filename='images/Entry_level.png') }}" alt="Interview Preparation Checklist">
+                           
+                            <img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 222117.png') }}" alt="Interview Preparation Checklist">
+                            Entry-Level Cover Letter </p>
+                        </div>
+                </div>
+    
+                
+    
+                <div class="resource-card">
+                    <h3>Executive Cover Letter</h3>
+                    <p>Sophisticated template for senior-level professionals, emphasizing leadership and strategic achievements.</p>
+                    <div id="imb">
+                        <p><img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 224434.png') }}" alt="Interview Preparation Checklist">
+                           
+                            <img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 224347.png') }}" alt="Interview Preparation Checklist">
+                            Executive Cover Letter </p>
+                        </div>
+                </div>
+    
+                <div class="resource-card">
+                    <h3>Internship Cover Letter</h3>
+                    <p>Ideal for students seeking internships. Emphasizes academic achievements, relevant coursework, and eagerness to gain practical experience.</p>
+                    <div id="imb">
+                        <p><img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 224929.png') }}" alt="Interview Preparation Checklist">
+                           
+                            <img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 224946.png') }}" alt="Interview Preparation Checklist">
+                             </p>
+                            <p><img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 225005.png') }}" alt="Interview Preparation Checklist">
+                           
+                                <img src="{{ url_for('static', filename='images/Screenshot 2025-04-17 224917.png') }}" alt="Interview Preparation Checklist">
+                                Internship Cover Letter </p>
+                        </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>© 2025 Career Resources Hub. All rights reserved.</p>
+            <p>Contact us at <p>rajma@gmail.com</p>
+            
+        </div>
+    </footer>
+    </body>
+    
+</html>
